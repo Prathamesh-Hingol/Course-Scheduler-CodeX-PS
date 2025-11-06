@@ -1,0 +1,33 @@
+.div1{
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color:rgb(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+
+}
+.div2{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width:400px;
+    
+}
+.Etitle{
+    width:90%;
+    padding: 8px;
+    margin-bottom: "10px";
+}
+.savebtn{
+    margin-right: 10px;
+    margin-bottom: 15px;
+     
+}
+.common{
+    margin-top: 15px;
+}

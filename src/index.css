@@ -1,0 +1,64 @@
+.rbc-header{
+  color: white;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 36px;
+  background-color: #17405d;
+}
+.rbc-allday-cell{
+  display: none;
+}
+.rbc-time-slot{
+  color:#74a4c3;
+  z-index:0;
+  background-color:#eff4f7;
+
+}
+.rbc-toolbar-label{
+  font-size: 26px;
+
+}
+.rbc-toolbar .rbc-btn-group button {
+  background-color: #e0e0e0;
+  border: none;
+  padding: 8px 12px;
+  margin: 0 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.rbc-toolbar .rbc-btn-group .rbc-active {
+  background-color: #17405d;
+  color: white;
+}
+.rbc-event {
+  width: 100% !important; /* Ensures full width inside the cell */
+  padding: 4px 8px;
+  box-sizing: border-box;
+}
+
+.rbc-toolbar {
+  background-color: #f8f9fa;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+
+.rbc-toolbar .rbc-btn-group button {
+  background-color: #17405d; 
+  color: #ffffff;
+  border: none;
+  margin: 0 4px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+
+
+ 
